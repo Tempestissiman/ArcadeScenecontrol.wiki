@@ -105,6 +105,7 @@ nil
 **Remarks**
 
 `resolution` must be a square integer that's no smaller than 64 and no larger than 8192. E.g: 64, 128, 256, 512,...
+
 `windowDetail` should be an integer number from 0 to 5.
 
 **Example**
