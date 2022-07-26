@@ -12,6 +12,7 @@ This is where you can find all information necessary for writing Scenecontrol sc
 - [StringChannel](StringChannel)
 - [Context](Context)
 - [Event](Event)
+- [Convert](Convert)
 
 **Channels**
 - [ValueChannel](ValueChannel)
@@ -45,6 +46,5 @@ This is where you can find all information necessary for writing Scenecontrol sc
 - [XYZ](XYZ)
 - [RGBA](RGBA)
 - [HSVA](HSVA)
-- [Convert](Convert)
 - [Easings](Easings)
 - [Blend modes](Blend-modes)
