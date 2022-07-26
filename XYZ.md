@@ -87,4 +87,4 @@ _
 | `+` | [XYZ](XYZ) | Add two vectors, or a vector with a number, or a number with a vector together |
 | `-` | [XYZ](XYZ) | Subtract two vectors, or a vector with a number, or a number with a vector together |
 | `*` | [XYZ](XYZ) | Multiply a vector with a number, or a number with a vector together |
-| `/` | [XYZ](XYZ) | Divide a vector with a number, or a number with a vector |
+| `/` | [XYZ](XYZ) | Divide a vector with a number |
