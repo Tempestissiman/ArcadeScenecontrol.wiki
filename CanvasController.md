@@ -94,14 +94,6 @@ Table of [Controller](Controller)
 
 _
 
-**Example**
-```lua
-local trackChildren = Scene.track.getChildren()
-for i, channel in ipairs(trackChildren) do
-    channel.colorA = Channel.constant(0)
-end
-```
-
 ---
 ### setParent(controller)
 
@@ -121,10 +113,3 @@ nil
 **Remarks**
 
 _
-
-**Example**
-```lua
-local canvas = Scene.createCanvas()
-local text = Scene.createText()
-text.setParent(canvas)
-```
