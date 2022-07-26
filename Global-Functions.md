@@ -1,5 +1,3 @@
-# Global functions
-
 **Descriptions**
 
 Functions accessible anywhere within a lua script.
