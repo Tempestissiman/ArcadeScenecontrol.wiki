@@ -10,6 +10,7 @@ All other types of controller will have properties and methods of this class.
 ---
 | Name | Type | Description |
 | - | - | - |
+| `isPersistent` | bool | Whether or not this controller is persistent |
 | `active` | [ValueChannel](ValueChannel) | Value 1 means object is enabled, 0 means object is disabled |
 
 ## Methods
