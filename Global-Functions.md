@@ -7,7 +7,7 @@ Functions accessible anywhere within a lua script.
 A few functions are shared with macros, so that's why they seem a bit redundant.
 
 ---
-#### addScenecontrol(name, arguments, definition)
+### addScenecontrol(name, arguments, definition)
 
 **Descriptions**
 
@@ -53,7 +53,7 @@ end)
 ```
 
 ---
-#### log(object)
+### log(object)
 
 **Descriptions**
 
@@ -80,7 +80,7 @@ log(Channel.keyframe())
 ```
 
 ---
-#### notify(object)
+### notify(object)
 
 **Descriptions**
 
@@ -107,7 +107,7 @@ notify(Channel.keyframe())
 ```
 
 ---
-#### xy(x, y)
+### xy(x, y)
 
 **Descriptions**
 
@@ -133,7 +133,7 @@ local coordinate = xy(1, 2)
 ```
 
 ---
-#### xyz(x, y, z)
+### xyz(x, y, z)
 
 **Descriptions**
 
@@ -160,7 +160,7 @@ local coordinate = xyz(1, 2, 3)
 ```
 
 ---
-#### rgba(r, g, b, a)
+### rgba(r, g, b, a)
 
 **Descriptions**
 
@@ -189,7 +189,7 @@ local whiteColor = rgba(255, 255, 255, 255)
 ```
 
 ---
-#### hsva(h, s, v, a)
+### hsva(h, s, v, a)
 
 **Descriptions**
 
@@ -217,7 +217,7 @@ local color = hsva(180, 1, 1, 1)
 ```
 
 ---
-#### toNumber(s)
+### toNumber(s)
 
 **Descriptions**
 
@@ -242,7 +242,7 @@ local num = toNumber("100")
 ```
 
 ---
-#### toBool(s)
+### toBool(s)
 
 **Descriptions**
 
