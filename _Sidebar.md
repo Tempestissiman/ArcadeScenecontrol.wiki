@@ -11,6 +11,7 @@
 - [StringChannel](StringChannel)
 - [Context](Context)
 - [Event](Event)
+- [Convert](Convert)
 
 **Channels**
 - [ValueChannel](ValueChannel)
@@ -44,6 +45,5 @@
 - [XYZ](XYZ)
 - [RGBA](RGBA)
 - [HSVA](HSVA)
-- [Convert](Convert)
 - [Easings](Easings)
 - [Blend modes](Blend-modes)
