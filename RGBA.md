@@ -24,7 +24,7 @@ _
 
 | Operator | Return type | Description |
 | - | - | - |
-| `+` | [XYZ](XYZ) | Add two colors, or a color with a number, or a number with a color together |
-| `-` | [XYZ](XYZ) | Subtract two colors, or a color with a number, or a number with a color together |
-| `*` | [XYZ](XYZ) | Multiply a color with a number, or a number with a color together |
-| `/` | [XYZ](XYZ) | Divide a color with a number |
+| `+` | [RGBA](RGBA) | Add two colors, or a color with a number, or a number with a color together |
+| `-` | [RGBA](RGBA) | Subtract two colors, or a color with a number, or a number with a color together |
+| `*` | [RGBA](RGBA) | Multiply a color with a number, or a number with a color together |
+| `/` | [RGBA](RGBA) | Divide a color with a number |
