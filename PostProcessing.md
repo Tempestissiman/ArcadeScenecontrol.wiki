@@ -1,5 +1,3 @@
-# PostProcessing
-
 ###### Descriptions
 Holds references to post processing controllers
 
