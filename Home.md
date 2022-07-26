@@ -19,6 +19,7 @@ This is where you can find all information necessary for writing Scenecontrol sc
 - [StringChannel](StringChannel)
 
 **Controllers**
+- [Controller](Controller)
 - [CanvasController](CanvasController)
 - [ImageController](ImageController)
 - [MeshController](MeshController)
