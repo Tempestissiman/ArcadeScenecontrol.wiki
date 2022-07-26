@@ -10,6 +10,7 @@ A few functions are shared with macros, so that's why they seem a bit redundant.
 #### addScenecontrol(name, arguments, definition)
 
 **Descriptions**
+
 Define a custom scenecontrol type.
 
 **Parameters**
@@ -20,9 +21,11 @@ Define a custom scenecontrol type.
 | `definition` | function | A function with a scenecontrol command as an input that defines the behaviour of this scenecontrol type |
 
 **Return types**
+
 nil
 
 **Remarks**
+
 `name` must not be the same as any other scenecontrol type's name already defined beforehand.
 
 **Example**
@@ -53,6 +56,7 @@ end)
 #### log(object)
 
 **Descriptions**
+
 Writing to the log file.
 
 **Parameters**
@@ -61,9 +65,11 @@ Writing to the log file.
 | `object` | any | Object to be logged |
 
 **Return types**
+
 nil
 
 **Remarks**
+
 The result can be viewed by pressing the "Error Log" button on the left side of the screen.
 
 **Example**
@@ -77,6 +83,7 @@ log(Channel.keyframe())
 #### notify(object)
 
 **Descriptions**
+
 Displaying a toast notification.
 
 **Parameters**
@@ -85,9 +92,11 @@ Displaying a toast notification.
 | `object` | any | Object to be displayed |
 
 **Return types**
+
 nil
 
 **Remarks**
+
 _
 
 **Example
@@ -101,6 +110,7 @@ notify(Channel.keyframe())
 #### xy(x, y)
 
 **Descriptions**
+
 Create a [XY](XY) object.
 
 **Parameters**
@@ -110,9 +120,11 @@ Create a [XY](XY) object.
 | `y` | number | The y component |
 
 **Return types**
+
 [XY](XY)
 
 **Remarks**
+
 _
 
 **Example**
@@ -124,6 +136,7 @@ local coordinate = xy(1, 2)
 #### xyz(x, y, z)
 
 **Descriptions**
+
 Create a [XYZ](XYZ) object.
 
 **Parameters**
@@ -134,9 +147,11 @@ Create a [XYZ](XYZ) object.
 | `z` | number | The z component |
 
 **Return types**
+
 [XYZ](XYZ)
 
 **Remarks**
+
 _
 
 **Example**
@@ -148,9 +163,11 @@ local coordinate = xyz(1, 2, 3)
 #### rgba(r, g, b, a)
 
 **Descriptions**
+
 Create an [RGBA](RGBA) object.
 
 **Parameters**
+
 | Name | Type | Description |
 | - | - | - |
 | `r` | number | The red value (0-255) |
@@ -159,9 +176,11 @@ Create an [RGBA](RGBA) object.
 | `a` | number | The alpha value (0-255) |
 
 **Return types**
+
 [RGBA](RGBA)
 
 **Remarks**
+
 _
 
 **Example**
@@ -173,6 +192,7 @@ local whiteColor = rgba(255, 255, 255, 255)
 #### hsva(h, s, v, a)
 
 **Descriptions**
+
 Create an [HSVA](HSVA) object.
 
 **Parameters**
@@ -184,9 +204,11 @@ Create an [HSVA](HSVA) object.
 | `a` | number | The alpha value (0-1) |
 
 **Return types**
+
 [HSVA](HSVA)
 
 **Remarks**
+
 _
 
 **Example**
@@ -198,6 +220,7 @@ local color = hsva(180, 1, 1, 1)
 #### toNumber(s)
 
 **Descriptions**
+
 Convert a string to a number.
 
 **Parameters**
@@ -206,9 +229,11 @@ Convert a string to a number.
 | `s` | string | The string to convert to number |
 
 **Return types**
+
 number
 
 **Remarks**
+
 _
 
 **Example**
@@ -220,6 +245,7 @@ local num = toNumber("100")
 #### toBool(s)
 
 **Descriptions**
+
 Convert a string to a boolean value.
 
 **Parameters**
@@ -228,9 +254,11 @@ Convert a string to a boolean value.
 | `s` | string | The string to convert to boolean |
 
 **Return types**
+
 boolean
 
 **Remarks**
+
 _
 
 **Example**
