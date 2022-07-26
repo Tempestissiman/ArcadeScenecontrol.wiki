@@ -3,6 +3,8 @@ This is where you can find all information necessary for writing Scenecontrol sc
 
 #### Table of content
 
+- [Tutorial](https://github.com/Tempestissiman/ArcadeScenecontrol)
+
 **Global**
 
 - [Global Functions](Global-Functions)
