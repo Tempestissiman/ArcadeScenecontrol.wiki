@@ -4,7 +4,7 @@ Returns a value from timing input, based on keys.
 
 **Remarks**
 
-Inherited from [ValueChannel](ValueChannel)
+Inherited from [ValueChannel](ValueChannel).
 
 ## Properties
 ---
