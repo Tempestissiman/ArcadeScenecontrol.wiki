@@ -13,6 +13,11 @@ This is where you can find all information necessary for writing Scenecontrol sc
 - [Context](Context)
 - [Event](Event)
 
+**Channels**
+- [ValueChannel](ValueChannel)
+- [KeyChannel](KeyChannel)
+- [StringChannel](StringChannel)
+
 **Controllers**
 - [CanvasController](CanvasController)
 - [ImageController](ImageController)
@@ -23,9 +28,22 @@ This is where you can find all information necessary for writing Scenecontrol sc
 - [TrackController](TrackController)
 - [NoteGroupController](NoteGroupController)
 
+**Post processing**
+- [AutoExposureController](AutoExposureController) 
+- [BloomController](BloomController) 
+- [ChromaticAberrationController](ChromaticAberrationController) 
+- [ColorGradingController](ColorGradingController) 
+- [DepthOfFieldController](DepthOfFieldController) 
+- [GrainController](GrainController) 
+- [LensDistortionController](LensDistortionController) 
+- [MotionBlurController](MotionBlurController) 
+- [VignetteController](VignetteController) 
+
 **Data types**
 - [XY](XY)
 - [XYZ](XYZ)
 - [RGBA](RGBA)
 - [HSVA](HSVA)
 - [Convert](Convert)
+- [Easings](Easings)
+- [Blend modes](Blend-modes)
