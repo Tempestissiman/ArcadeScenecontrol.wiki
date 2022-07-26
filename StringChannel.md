@@ -6,6 +6,11 @@ Define changing string values. Has static methods that allow for creation of str
 
 _
 
+## Properties
+| Name | Type | Description |
+| - | - | - |
+| `keyCount` | number | The number of keys added to this channel |
+
 ## Methods
 ---
 ### create()
