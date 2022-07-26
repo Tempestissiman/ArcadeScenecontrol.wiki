@@ -66,4 +66,4 @@ _
 | `+` | [XY](XY) | Add two vectors, or a vector with a number, or a number with a vector together |
 | `-` | [XY](XY) | Subtract two vectors, or a vector with a number, or a number with a vector together |
 | `*` | [XY](XY) | Multiply a vector with a number, or a number with a vector together |
-| `/` | [XY](XY) | Divide a vector with a number, or a number with a vector |
+| `/` | [XY](XY) | Divide a vector with a number |
