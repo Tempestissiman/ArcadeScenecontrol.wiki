@@ -72,7 +72,7 @@ Create a FFT (Fast Fourier Transform) channel, that calculates the loudness of c
 
 **Return types**
 
-[FFTChannel](FFTChannel)
+[ValueChannel](ValueChannel)
 
 **Remarks**
 
