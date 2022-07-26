@@ -1,33 +1,33 @@
 # Global functions
 
-###### Descriptions
+**Descriptions**
 
 Functions accessible anywhere within a lua script.
 
-###### Remarks
+**Remarks**
 
 A few functions are shared with macros, so that's why they seem a bit redundant.
 
 ---
 #### addScenecontrol(name, arguments, definition)
 
-###### Descriptions
+**Descriptions**
 Define a custom scenecontrol type.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `name` | string | The scenecontrol type's name  |
 | `arguments` | number / Table (of string) | If number: represent the number of arguments of this scenecontrol type. If table, lists the name of each arguments of this scenecontrol type |
 | `definition` | function | A function with a scenecontrol command as an input that defines the behaviour of this scenecontrol type |
 
-###### Return types
+**Return types**
 nil
 
-###### Remarks
+**Remarks**
 `name` must not be the same as any other scenecontrol type's name already defined beforehand.
 
-###### Example
+**Example**
 ```lua
 addScenecontrol("myType", 3, function(cmd)
     log(cmd.timing)
@@ -54,21 +54,21 @@ end)
 ---
 #### log(object)
 
-###### Descriptions
+**Descriptions**
 Writing to the log file.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `object` | any | Object to be logged |
 
-###### Return types
+**Return types**
 nil
 
-###### Remarks
+**Remarks**
 The result can be viewed by pressing the "Error Log" button on the left side of the screen.
 
-###### Example
+**Example**
 ```lua
 log("Hello, world!")
 log(616)
@@ -78,21 +78,21 @@ log(Channel.keyframe())
 ---
 #### notify(object)
 
-###### Descriptions
+**Descriptions**
 Displaying a toast notification.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `object` | any | Object to be displayed |
 
-###### Return types
+**Return types**
 nil
 
-###### Remarks
+**Remarks**
 _
 
-###### Example
+**Example
 ```lua
 notify("Hello, world!")
 notify(616)
@@ -102,22 +102,22 @@ notify(Channel.keyframe())
 ---
 #### xy(x, y)
 
-###### Descriptions
+**Descriptions**
 Create a [XY](XY) object.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `x` | number | The x component |
 | `y` | number | The y component |
 
-###### Return types
+**Return types**
 [XY](XY)
 
-###### Remarks
+**Remarks**
 _
 
-###### Example
+**Example**
 ```lua
 local coordinate = xy(1, 2)
 ```
@@ -125,23 +125,23 @@ local coordinate = xy(1, 2)
 ---
 #### xyz(x, y, z)
 
-###### Descriptions
+**Descriptions**
 Create a [XYZ](XYZ) object.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `x` | number | The x component |
 | `y` | number | The y component |
 | `z` | number | The z component |
 
-###### Return types
+**Return types**
 [XYZ](XYZ)
 
-###### Remarks
+**Remarks**
 _
 
-###### Example
+**Example**
 ```lua
 local coordinate = xyz(1, 2, 3)
 ```
@@ -149,10 +149,10 @@ local coordinate = xyz(1, 2, 3)
 ---
 #### rgba(r, g, b, a)
 
-###### Descriptions
+**Descriptions**
 Create an [RGBA](RGBA) object.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `r` | number | The red value (0-255) |
@@ -160,13 +160,13 @@ Create an [RGBA](RGBA) object.
 | `b` | number | The green value (0-255) |
 | `a` | number | The alpha value (0-255) |
 
-###### Return types
+**Return types**
 [RGBA](RGBA)
 
-###### Remarks
+**Remarks**
 _
 
-###### Example
+**Example**
 ```lua
 local whiteColor = rgba(255, 255, 255, 255)
 ```
@@ -174,10 +174,10 @@ local whiteColor = rgba(255, 255, 255, 255)
 ---
 #### hsva(h, s, v, a)
 
-###### Descriptions
+**Descriptions**
 Create an [HSVA](HSVA) object.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `h` | number | The hue value (0-360) |
@@ -185,13 +185,13 @@ Create an [HSVA](HSVA) object.
 | `v` | number | The brightness value (0-1) |
 | `a` | number | The alpha value (0-1) |
 
-###### Return types
+**Return types**
 [HSVA](HSVA)
 
-###### Remarks
+**Remarks**
 _
 
-###### Example
+**Example**
 ```lua
 local color = hsva(180, 1, 1, 1)
 ```
@@ -199,21 +199,21 @@ local color = hsva(180, 1, 1, 1)
 ---
 #### toNumber(s)
 
-###### Descriptions
+**Descriptions**
 Convert a string to a number.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `s` | string | The string to convert to number |
 
-###### Return types
+**Return types**
 number
 
-###### Remarks
+**Remarks**
 _
 
-###### Example
+**Example**
 ```lua
 local num = toNumber("100")
 ```
@@ -221,21 +221,21 @@ local num = toNumber("100")
 ---
 #### toBool(s)
 
-###### Descriptions
+**Descriptions**
 Convert a string to a boolean value.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `s` | string | The string to convert to boolean |
 
-###### Return types
+**Return types**
 boolean
 
-###### Remarks
+**Remarks**
 _
 
-###### Example
+**Example**
 ```lua
 local num = toBool("true")
 ```
