@@ -1,6 +1,6 @@
 **Descriptions**
 
-Controller for Chromatic Aberration effect.
+Controller for Color Grading effect.
 
 **Remarks**
 
