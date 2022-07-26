@@ -53,8 +53,6 @@ A canvas can either be world-space, or screen-space, which is determined by when
 
 `pivotX, pivotY` will affect how `translationX` and `translationY` will convert into actual position of the object.
 
-`alpha` will determine the opacity of all images and texts parented to this controller.
-
 `textureOffsetX, textureOffsetY, textureScaleX, textureScaleY` properties are shared among all objects using the same material instance. Use `isNewMaterialInstance = true` when creating them to avoid this.
 
 ## Methods
