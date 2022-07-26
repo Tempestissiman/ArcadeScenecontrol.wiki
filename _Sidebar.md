@@ -18,6 +18,7 @@
 - [StringChannel](StringChannel)
 
 **Controllers**
+- [Controller](Controller)
 - [CanvasController](CanvasController)
 - [ImageController](ImageController)
 - [MeshController](MeshController)
