@@ -6,12 +6,6 @@ Controller for a canvas object.
 
 Inherited from [Controller](Controller)
 
-A canvas does not draw anything on its own, but is used for containing other objects like images, texts, sprites, etc.
-
-It's also how you can change the sorting layer and sorting order of images and texts, which do not have such properties on their own.
-
-A canvas can either be world-space, or screen-space, which is determined by when it was created through `Scene.createCanvas`
-
 ## Properties
 ---
 | Name | Type | Description |
