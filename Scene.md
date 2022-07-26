@@ -36,25 +36,28 @@ _
 ## Methods
 
 ---
-#### createSprite(imgPath, material = "default", newMaterialInstance = false)
+### createSprite(imgPath, material = "default", newMaterialInstance = false)
 
-###### Descriptions
+**Descriptions**
+
 Creates an sprite object and returns its controller.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `imgPath` | string | The path to the image file |
 | `material` | string | The image's blend mode. See [Blend modes](Blend-modes) |
 | `newMaterialInstance` | boolean | Whether or not to create a new material instance |
 
-###### Return types
+**Return types**
+
 [SpriteController](SpriteController)
 
-###### Remarks
+**Remarks**
+
 `newMaterialInstance` should be left to false unless you intend on changing its texture offset or scaling.
 
-###### Example
+**Example**
 ```lua
 local sprite = Scene.createSprite("test.jpg")
 local sprite2 = Scene.createSprite("test2.png", "fastadd")
@@ -62,25 +65,28 @@ local sprite3 = Scene.createSprite("test3.png", "fastmultiply", true)
 ```
 
 ---
-#### createImage(imgPath, material = "default", newMaterialInstance = false)
+### createImage(imgPath, material = "default", newMaterialInstance = false)
 
-###### Descriptions
+**Descriptions**
+
 Creates an image object and returns its controller.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `imgPath` | string | The path to the image file |
 | `material` | string | The image's blend mode. See [Blend modes](Blend-modes) |
 | `newMaterialInstance` | boolean | Whether or not to create a new material instance |
 
-###### Return types
+**Return types**
+
 [ImageController](ImageController)
 
-###### Remarks
+**Remarks**
+
 `newMaterialInstance` should be left to false unless you intend on changing its texture offset or scaling.
 
-###### Example
+**Example**
 ```lua
 local img = Scene.createImage("test.jpg")
 local img2 = Scene.createImage("test2.png", "fastadd")
@@ -88,35 +94,39 @@ local img3 = Scene.createImage("test3.png", "fastmultiply", true)
 ```
 
 ---
-#### createCanvas(worldSpace = false)
+### createCanvas(worldSpace = false)
 
-###### Descriptions
+**Descriptions**
+
 Creates an world-space canvas or screen-space canvas and returns its controller.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `worldSpace` | boolean | Whether or not to create a world-space canvas |
 
-###### Return types
+**Return types**
+
 [CanvasController](CanvasController)
 
-###### Remarks
+**Remarks**
+
 _
 
-###### Example
+**Example**
 ```lua
 local img = Scene.createCanvas() -- A screen-space canvas
 local img = Scene.createCanvas(true)
 ```
 
 ---
-#### createText(font = "default", fontSize = 40, lineSpacing = 1, alignment = "middlecenter")
+### createText(font = "default", fontSize = 40, lineSpacing = 1, alignment = "middlecenter")
 
-###### Descriptions
+**Descriptions**
+
 Creates a text object and returns its controller.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `font` | string | The font to use |
@@ -124,10 +134,12 @@ Creates a text object and returns its controller.
 | `lineSpacing` | number | The line spacing of the text |
 | `alignment` | string | How to align the text relative to its width and height |
 
-###### Return types
+**Return types**
+
 [TextController](TextController)
 
-###### Remarks
+**Remarks**
+
 `font` must be a font already installed on the user's operating system.
 `alignment` can be one of the following (case insensitive)
 - `"upperleft"`
@@ -140,7 +152,7 @@ Creates a text object and returns its controller.
 - `"lowercenter"`
 - `"lowerright"`
 
-###### Example
+**Example**
 ```lua
 local txt = Scene.createText()
 local txt2 = Scene.createText("Forte")
@@ -148,46 +160,52 @@ local txt3 = Scene.createText("Wingdings", 50, 1, "middleleft")
 ```
 
 ---
-#### createMesh(objPath, texturePath)
+### createMesh(objPath, texturePath)
 
-###### Descriptions
+**Descriptions**
+
 Creates a 3D mesh object and returns its controller.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `objPath` | string | The path to the .obj file |
 | `texturePath` | string | The path to the image texture file |
 
-###### Return types
+**Return types**
+
 [MeshController](MeshController)
 
-###### Remarks
+**Remarks**
+
 Both `objPath` and `texturePath` are relative to the parent Scenecontrol folder, not the script that called this method.
 
-###### Example
+**Example**
 ```lua
 local mesh = Scene.createMesh("model.obj", "model.jpg")
 ```
 
 ---
-#### getNoteGroup(tg)
+### getNoteGroup(tg)
 
-###### Descriptions
+**Descriptions**
+
 Retrieves the note group controller of a timing group.
 
-###### Parameters
+**Parameters**
 | Name | Type | Description |
 | - | - | - |
 | `tg` | number | The timing group number |
 
-###### Return types
+**Return types**
+
 [NoteGroupController](NoteGroupController)
 
-###### Remarks
+**Remarks**
+
 Returns nil if input number is an invalid timing group number.
 
-###### Example
+**Example**
 ```lua
 local mainTg = Scene.getNoteGroup(0)
 addScenecontrol("myType", 0, function(cmd)
