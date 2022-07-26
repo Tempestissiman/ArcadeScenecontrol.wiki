@@ -10,7 +10,6 @@ _
 ---
 | Name | Type | Description |
 | - | - | - |
-| `_` | _ | _ |
 | `autoExposure` | [AutoExposureController](AutoExposureController) | Controller for Auto Exposure effect |
 | `Bloom` | [BloomController](BloomController) | Controller for Bloom effect |
 | `ChromaticAberration` | [ChromaticAberrationController](ChromaticAberrationController) | Controller for Chromatic Aberration effect |
