@@ -1,5 +1,7 @@
 #### Table of content
 
+- [Home](Home)
+
 **Global**
 
 - [Global Functions](Global-Functions)
