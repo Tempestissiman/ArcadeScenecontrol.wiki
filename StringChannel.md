@@ -121,7 +121,7 @@ Remove a key with the exact timing.
 
 **Return types**
 
-[ValueChannel](ValueChannel)
+[StringChannel](StringChannel)
 
 **Remarks**
 
@@ -147,7 +147,7 @@ Removess the index-th key.
 
 **Return types**
 
-[ValueChannel](ValueChannel)
+[StringChannel](StringChannel)
 
 **Remarks**
 
